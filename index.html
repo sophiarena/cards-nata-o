@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Luiza</title>
+ 
+    <style>
+body { /* estilo do geral corpo da página*/
+    background-image: url();
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(2, 2, 36); /* cor de fundo */
+    margin: 20px; /* Espaçamento externo */
+}
+ 
+    header {
+    background-image: url(https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGd0enN1M2FuMnN5czZobWt0ejFnanE4NnhyZjN0dnE1a3VuMm9jaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Lb6XHMD4g12r30rQGZ/giphy.gif);
+    background-color: rgb(30, 30, 87); /*Muda a cor do fundo */
+    color: rgb(255, 255, 255); /* coloca textos nos cantos */
+    padding: 20px; /* ajuste o espaço interno */
+    text-align: center; /*coloca os textos no centro */
+    
+}
+ 
+nav a { 
+    color: rgb(255, 255, 255); /* muda cor das letras*/
+    margin: 0 10px;/* cria uma margem nos cantos*/
+    text-decoration: none; /*Tira a linha de baixo dos links*/
+    font-size: 20 px; /*Tamanho da fonte*/
+}
+
+nav a :hover{
+ text-decoration: underline; /*aparece uma linha quando passa o mouse*/
+ color: red; /* Muda a cor ao passar o mouse*/
+
+}
+
+.fundo {
+    display: flex; /*Define qyue os elementos devem ficar um ao lado do outro*/
+    gap: 10px; /* Define um espaçamento entre os itens*/
+    width: 100%; /* ocupa toda a largura */
+    height: 100%; /* Ocupa toda a altura*/
+    flex-wrap: wrap; /* permite quebrar a linha*/
+    justify-content: space-around; /* Distribui os cards*/
+    margin-top: 10px; /* espaço acim*/
+
+
+}
+
+.card {
+    width: 280px; /*largura fixa*/
+    height: 350px; /* altura fixa*/
+    align-items: center; /* centreliza conteúdos*/
+    text-align: center; /* centraliza texto*/
+    background-color: rgb(93, 90, 186) ; /* cor do care*/
+    border-radius: 20px; /* cantos arrendondados*/
+    padding: 10px; /* espaço interno*/
+    margin: 10px; /* espaço lateral e horizontol do card*/
+
+
+
+}
+
+.card img { /* imagem do card*/
+    width: 100%;/* ocupa toda a largura*/
+    height: 80%; /* ocupa 80% da altura*/
+    object-fit: cover; /* ajusta sem distorcer*/
+    border-radius: 15px; /* cantos arredondados*/
+
+
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgb(247, 151, 8);
+    box-shadow: 0 15px 20px rgb(88, 77, 126);
+    color: white;
+    background-image: url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMThqdG42dTN5cnpvdnc5bXI3Y3QwNThrbThzbGxpNXY5dmoybDVqcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U3qYN8S0j3bpK/giphy.webp);
+}
+
+
+
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><strong>NATAÇÃO </strong></h1>
+    <hr>
+    <nav>
+        <a href="https://www.olympics.com/pt/olympic-games/brisbane-2032">natação</a>
+        <a href="https://www.natacaoc3.com.br/">C3</a>
+    </nav>
+    <hr>
+</header>
+
+<div class="subtitulo">
+    <h2>melhores atletas de natação</h2>
+    <hr>
+</div>
+
+<!-- fundo dos cards-->
+<div class="fundo">
+
+    <!--Card - 1-->
+    <a href="https://www.youtube.com/watch?v=5B7bNUAzaPs">
+    <div class="card">
+        <img src="https://wallpapers.com/images/hd/michael-phelps-olympic-game-rqjr4cc1x6xxq67n.jpg" alt="">
+        <h2>Felphs</h2>
+    </div>
+    </a>
+
+     <!--Card - 2--> 
+     <a href="https://www.bing.com/videos/riverview/relatedvideo?q=nata%c3%a7%c3%a3o+cielo&&mid=577AD89DB4778593760D577AD89DB4778593760D&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUCeQDeRSZZUDPdsY2cp6VNNA&mmscn=stvo&FORM=VRDGAR">  
+    <div class="card">
+        <img src="https://th.bing.com/th/id/R.8ce49b4a60ee9d8b03da13d47a21444d?rik=cYLUZ4%2bcHXZHcw&riu=http%3a%2f%2fdamasdoesporte.com.br%2fwp-content%2fuploads%2f2016%2f07%2f4906491.jpg&ehk=BIgJQGQ9jlekv5vDD9V4RcsyBAJ5GoQw0TWmd2Z%2b%2fy8%3d&risl=&pid=ImgRaw&r=0">
+        <h2>Cielo</h2>
+    </div>
+    </a> 
+
+     <!--Card - 3-->
+    <div class="card">
+        <img src="https://conteudo.imguol.com.br/c/esporte/74/2022/06/23/summer-mcintosh-do-canada-e-um-dos-destaques-do-mundial-de-esportes-aquaticos-de-2022-1656002609345_v2_900x506.jpg" alt="">
+        <h2>Summer</h2>
+    </div>
+
+     <!--Card - 4-->
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OSK.HERONqCrsQBUx8xp6gFZhZiahbrfmOjRH4ynmKaR1hJ1J_0?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h2>Katie Ledecky</h2>
+    </div>
+
+
+
+
+
+
+
+
+
+</div>
+
+</body>
+</html>
